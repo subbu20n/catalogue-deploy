@@ -8,7 +8,7 @@ pipeline {
         ACC_ID = "888947293288"
         PROJECT = "roboshop"
         COMPONENT = "catalogue"
-    }
+    }  
     options {
         timeout(time: 30, unit: 'MINUTES') 
         disableConcurrentBuilds()
@@ -19,8 +19,8 @@ pipeline {
     }
     // Build 
     stages{
-         stage('Deploy') {
-            steps {
+         stage('Deploy') { 
+            steps {  
                 script {
                     withAWS(credentials: 'aws-creds', region: 'us-east-1') {
                         sh """
